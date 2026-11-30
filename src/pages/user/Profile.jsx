@@ -86,7 +86,7 @@ const Profile = () => {
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
-            <Button as={Link} to="/user-dashboard" color="light">
+            <Button as={Link} to="/user/user-dashboard" color="light">
               Back to Dashboard
             </Button>
             <Button as={Link} to="/" color="blue">

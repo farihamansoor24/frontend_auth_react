@@ -112,7 +112,7 @@ const UserDashboard = () => {
 
           <div className="flex flex-wrap items-center gap-3">
             {/* Top Banner Profile Link */}
-            <Button as={Link} to="/user-profile" color="light">
+            <Button as={Link} to="/user/user-profile" color="light">
               Profile
             </Button>
             <Button as={Link} to="/contact" color="blue">
