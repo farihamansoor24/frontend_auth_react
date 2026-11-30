@@ -17,7 +17,7 @@ const ProtectedRoutes = ({ role }) => {
   if (role && user.role?.toLowerCase() !== role.toLowerCase()) {
     const fallbackPath =
       user.role?.toLowerCase() === "admin"
-        ? "/admin-dashboard"
+        ? "/admin/admin-dashboard"
         : "/user/user-dashboard";
     return <Navigate to={fallbackPath} replace />;
   }

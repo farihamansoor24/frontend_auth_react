@@ -16,10 +16,10 @@ import ResetPassword from "../pages/ResetPassword";
   {/* Main Layout for user pages */}
     <Route path='/' element={<MainLayout />}>
           <Route index  element={<Home />} />
-          <Route path='/about' element={<About />} />
-          <Route path='/contact' element={<Contact />} />
-          <Route path='/login'  element={<Login />} />
-           <Route path='/signup' element={<Signup />} />
+          <Route path='about' element={<About />} />
+          <Route path='contact' element={<Contact />} />
+          <Route path='login'  element={<Login />} />
+           <Route path='signup' element={<Signup />} />
          
     </Route>
     {/* Reset Password */}
@@ -27,8 +27,8 @@ import ResetPassword from "../pages/ResetPassword";
   {/* User Protected Routes */}
 <Route element={<ProtectedRoutes role="user" />}>
   <Route path="/user">
-    <Route path="user-dashboard" element={<UserDashboard />} />
-    <Route path="user-profile" element={<Profile />} />
+    <Route path="/user-dashboard" element={<UserDashboard />} />
+    <Route path="/user-profile" element={<Profile />} />
   </Route>
 </Route>
 
