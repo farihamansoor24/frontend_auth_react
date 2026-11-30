@@ -44,7 +44,7 @@ const Signup = () => {
       setUser(res.data.user);
       setToken(res.data.token);
     //  setStatusMessage("Account created! Redirecting to login...");
-             setTimeout(() => navigate("/user-dashboard"), 700);
+             setTimeout(() => navigate("/user/user-dashboard"), 700);
     }
 
   };
