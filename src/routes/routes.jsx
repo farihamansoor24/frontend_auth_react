@@ -27,8 +27,8 @@ import ResetPassword from "../pages/ResetPassword";
   {/* User Protected Routes */}
 <Route element={<ProtectedRoutes role="user" />}>
   <Route path="/user">
-    <Route path="/user-dashboard" element={<UserDashboard />} />
-    <Route path="/user-profile" element={<Profile />} />
+    <Route path="user-dashboard" element={<UserDashboard />} />
+    <Route path="user-profile" element={<Profile />} />
   </Route>
 </Route>
 
