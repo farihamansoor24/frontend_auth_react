@@ -80,7 +80,7 @@ const UserDashboard = () => {
   const user = savedUser || {
     name: "User",
     email: "user@example.com",
-    role: "Member",
+    role: "user",
   };
 
   const [activities] = useState(initialActivities);
